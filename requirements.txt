@@ -1,0 +1,10 @@
+torch
+torch-geometric
+numpy
+pandas
+networkx
+matplotlib
+scikit-learn
+wbgapi
+requests
+tqdm

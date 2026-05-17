@@ -1,0 +1,18 @@
+# Python files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data directories
+real_data/
+
+# Logs and caches
+*.log
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
